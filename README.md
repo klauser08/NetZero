@@ -84,3 +84,12 @@ Open **`http://localhost:3000/calculator`** in your browser!
 
 ## 📄 License
 This project is open source and available under the [ISC License](LICENSE).
+
+
+## Reproducible offline evaluation
+
+Run `node benchmarks/evaluate.js > results-local.json` from the repository root. See [recorded results](benchmarks/results.json).
+
+48 manually authored queries (12 per source category), 13 committed chunks, 128-dimensional hash vectors. Category relevance is defined by source file, not passage-level or human answer quality. Baseline: distinct lowercased alphanumeric query-token overlap against each chunk, stable original-order ties; both methods retrieve top 3. Hash retrieval Hit@1 36/48, Hit@3 46/48, Precision@3 68/144; lexical baseline 45/48, 47/48, 82/144 respectively. Full context 5,785 JS string characters; mean top-3 context 1,401.875 characters (75.77% reduction, excluding prompt overhead). All 50 synthetic footprint profiles produced a fallback response with three sources after 250 injected SDK failures. The recorded run executed the same evaluation function and fetched repository modules in an isolated JavaScript runtime using injected fs/SDK mocks; no live API, latency, answer quality or production uptime measured. The Node CLI wrapper is provided for reproduction, not independently executed in the original run. The stored vectors exactly match the fallback vectorizer, so live Gemini query vectors may be incompatible. Do not mix embedding models; regenerate the index with consistent embeddings before live evaluation. The lexical baseline wins on this small authored dataset. No production source changed.
+
+Source blobs: vectorStore.js `632f9d4bedcf63be300420f9e9ecfcda9aa2681f`, ragService.js `022896818dd129b11b4e1f6ca9f6c8b1f5747493`, vectorStore.json `d815875e3424a75ead6b5e1c893336540738f3b1`.
