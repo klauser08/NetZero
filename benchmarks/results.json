@@ -1,0 +1,1245 @@
+{
+  "documents": 13,
+  "dimensions": [
+    128
+  ],
+  "queries": 48,
+  "hashed": {
+    "hit1": 36,
+    "hit3": 46,
+    "relevantAt3": 68
+  },
+  "lexical": {
+    "hit1": 45,
+    "hit3": 47,
+    "relevantAt3": 82
+  },
+  "fullContextChars": 5785,
+  "meanTop3Chars": 1401.875,
+  "fallbackPassed": 50,
+  "failedCalls": 250,
+  "rows": [
+    {
+      "label": "electricity_energy.md",
+      "query": "reduce household electricity",
+      "hashed": [
+        "electricity_energy.md",
+        "diet_food.md",
+        "transportation.md"
+      ],
+      "lexical": [
+        "electricity_energy.md",
+        "cooking_lpg.md",
+        "diet_food.md"
+      ],
+      "contextChars": 1369
+    },
+    {
+      "label": "electricity_energy.md",
+      "query": "efficient air conditioners",
+      "hashed": [
+        "electricity_energy.md",
+        "electricity_energy.md",
+        "electricity_energy.md"
+      ],
+      "lexical": [
+        "electricity_energy.md",
+        "cooking_lpg.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1403
+    },
+    {
+      "label": "electricity_energy.md",
+      "query": "LED lights instead of bulbs",
+      "hashed": [
+        "diet_food.md",
+        "transportation.md",
+        "electricity_energy.md"
+      ],
+      "lexical": [
+        "electricity_energy.md",
+        "cooking_lpg.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1710
+    },
+    {
+      "label": "electricity_energy.md",
+      "query": "rooftop solar panels",
+      "hashed": [
+        "electricity_energy.md",
+        "cooking_lpg.md",
+        "diet_food.md"
+      ],
+      "lexical": [
+        "cooking_lpg.md",
+        "electricity_energy.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1369
+    },
+    {
+      "label": "electricity_energy.md",
+      "query": "turn off standby devices",
+      "hashed": [
+        "electricity_energy.md",
+        "cooking_lpg.md",
+        "diet_food.md"
+      ],
+      "lexical": [
+        "electricity_energy.md",
+        "transportation.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1212
+    },
+    {
+      "label": "electricity_energy.md",
+      "query": "five star refrigerator",
+      "hashed": [
+        "transportation.md",
+        "diet_food.md",
+        "transportation.md"
+      ],
+      "lexical": [
+        "electricity_energy.md",
+        "cooking_lpg.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1455
+    },
+    {
+      "label": "electricity_energy.md",
+      "query": "inverter compressor efficiency",
+      "hashed": [
+        "cooking_lpg.md",
+        "cooking_lpg.md",
+        "electricity_energy.md"
+      ],
+      "lexical": [
+        "electricity_energy.md",
+        "cooking_lpg.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1569
+    },
+    {
+      "label": "electricity_energy.md",
+      "query": "grid carbon intensity",
+      "hashed": [
+        "electricity_energy.md",
+        "cooking_lpg.md",
+        "electricity_energy.md"
+      ],
+      "lexical": [
+        "electricity_energy.md",
+        "diet_food.md",
+        "transportation.md"
+      ],
+      "contextChars": 1138
+    },
+    {
+      "label": "electricity_energy.md",
+      "query": "lower power bills",
+      "hashed": [
+        "electricity_energy.md",
+        "transportation.md",
+        "diet_food.md"
+      ],
+      "lexical": [
+        "electricity_energy.md",
+        "cooking_lpg.md",
+        "electricity_energy.md"
+      ],
+      "contextChars": 1585
+    },
+    {
+      "label": "electricity_energy.md",
+      "query": "smart power strips",
+      "hashed": [
+        "electricity_energy.md",
+        "transportation.md",
+        "transportation.md"
+      ],
+      "lexical": [
+        "electricity_energy.md",
+        "cooking_lpg.md",
+        "electricity_energy.md"
+      ],
+      "contextChars": 1689
+    },
+    {
+      "label": "electricity_energy.md",
+      "query": "air conditioner temperature",
+      "hashed": [
+        "electricity_energy.md",
+        "diet_food.md",
+        "diet_food.md"
+      ],
+      "lexical": [
+        "electricity_energy.md",
+        "cooking_lpg.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1485
+    },
+    {
+      "label": "electricity_energy.md",
+      "query": "coal power emissions",
+      "hashed": [
+        "electricity_energy.md",
+        "diet_food.md",
+        "electricity_energy.md"
+      ],
+      "lexical": [
+        "electricity_energy.md",
+        "electricity_energy.md",
+        "electricity_energy.md"
+      ],
+      "contextChars": 1222
+    },
+    {
+      "label": "cooking_lpg.md",
+      "query": "reduce LPG cylinder gas",
+      "hashed": [
+        "cooking_lpg.md",
+        "transportation.md",
+        "cooking_lpg.md"
+      ],
+      "lexical": [
+        "cooking_lpg.md",
+        "cooking_lpg.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1261
+    },
+    {
+      "label": "cooking_lpg.md",
+      "query": "pressure cooker meals",
+      "hashed": [
+        "transportation.md",
+        "cooking_lpg.md",
+        "transportation.md"
+      ],
+      "lexical": [
+        "cooking_lpg.md",
+        "diet_food.md",
+        "transportation.md"
+      ],
+      "contextChars": 1469
+    },
+    {
+      "label": "cooking_lpg.md",
+      "query": "soak lentils before boiling",
+      "hashed": [
+        "electricity_energy.md",
+        "cooking_lpg.md",
+        "transportation.md"
+      ],
+      "lexical": [
+        "cooking_lpg.md",
+        "cooking_lpg.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1277
+    },
+    {
+      "label": "cooking_lpg.md",
+      "query": "cover cooking pots",
+      "hashed": [
+        "cooking_lpg.md",
+        "diet_food.md",
+        "cooking_lpg.md"
+      ],
+      "lexical": [
+        "cooking_lpg.md",
+        "cooking_lpg.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1434
+    },
+    {
+      "label": "cooking_lpg.md",
+      "query": "induction cooktop efficiency",
+      "hashed": [
+        "cooking_lpg.md",
+        "electricity_energy.md",
+        "transportation.md"
+      ],
+      "lexical": [
+        "cooking_lpg.md",
+        "cooking_lpg.md",
+        "electricity_energy.md"
+      ],
+      "contextChars": 1264
+    },
+    {
+      "label": "cooking_lpg.md",
+      "query": "gas flame thermal efficiency",
+      "hashed": [
+        "cooking_lpg.md",
+        "cooking_lpg.md",
+        "electricity_energy.md"
+      ],
+      "lexical": [
+        "cooking_lpg.md",
+        "cooking_lpg.md",
+        "electricity_energy.md"
+      ],
+      "contextChars": 1182
+    },
+    {
+      "label": "cooking_lpg.md",
+      "query": "solar powered cooking",
+      "hashed": [
+        "cooking_lpg.md",
+        "diet_food.md",
+        "cooking_lpg.md"
+      ],
+      "lexical": [
+        "cooking_lpg.md",
+        "cooking_lpg.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1434
+    },
+    {
+      "label": "cooking_lpg.md",
+      "query": "save fuel in kitchen",
+      "hashed": [
+        "transportation.md",
+        "cooking_lpg.md",
+        "diet_food.md"
+      ],
+      "lexical": [
+        "transportation.md",
+        "cooking_lpg.md",
+        "diet_food.md"
+      ],
+      "contextChars": 1146
+    },
+    {
+      "label": "cooking_lpg.md",
+      "query": "cylinder combustion emissions",
+      "hashed": [
+        "cooking_lpg.md",
+        "transportation.md",
+        "transportation.md"
+      ],
+      "lexical": [
+        "cooking_lpg.md",
+        "cooking_lpg.md",
+        "transportation.md"
+      ],
+      "contextChars": 1147
+    },
+    {
+      "label": "cooking_lpg.md",
+      "query": "rice soaking duration",
+      "hashed": [
+        "transportation.md",
+        "cooking_lpg.md",
+        "cooking_lpg.md"
+      ],
+      "lexical": [
+        "cooking_lpg.md",
+        "cooking_lpg.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1012
+    },
+    {
+      "label": "cooking_lpg.md",
+      "query": "efficient cookware",
+      "hashed": [
+        "electricity_energy.md",
+        "electricity_energy.md",
+        "transportation.md"
+      ],
+      "lexical": [
+        "cooking_lpg.md",
+        "cooking_lpg.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1326
+    },
+    {
+      "label": "cooking_lpg.md",
+      "query": "switch from LPG to induction",
+      "hashed": [
+        "cooking_lpg.md",
+        "transportation.md",
+        "cooking_lpg.md"
+      ],
+      "lexical": [
+        "cooking_lpg.md",
+        "cooking_lpg.md",
+        "transportation.md"
+      ],
+      "contextChars": 1261
+    },
+    {
+      "label": "transportation.md",
+      "query": "public transit commute",
+      "hashed": [
+        "transportation.md",
+        "cooking_lpg.md",
+        "diet_food.md"
+      ],
+      "lexical": [
+        "transportation.md",
+        "cooking_lpg.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1569
+    },
+    {
+      "label": "transportation.md",
+      "query": "tire pressure fuel efficiency",
+      "hashed": [
+        "transportation.md",
+        "cooking_lpg.md",
+        "cooking_lpg.md"
+      ],
+      "lexical": [
+        "transportation.md",
+        "cooking_lpg.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1492
+    },
+    {
+      "label": "transportation.md",
+      "query": "avoid aggressive driving",
+      "hashed": [
+        "transportation.md",
+        "electricity_energy.md",
+        "transportation.md"
+      ],
+      "lexical": [
+        "transportation.md",
+        "cooking_lpg.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1359
+    },
+    {
+      "label": "transportation.md",
+      "query": "remove heavy vehicle cargo",
+      "hashed": [
+        "transportation.md",
+        "transportation.md",
+        "transportation.md"
+      ],
+      "lexical": [
+        "transportation.md",
+        "transportation.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1604
+    },
+    {
+      "label": "transportation.md",
+      "query": "take a bus to work",
+      "hashed": [
+        "transportation.md",
+        "cooking_lpg.md",
+        "electricity_energy.md"
+      ],
+      "lexical": [
+        "transportation.md",
+        "transportation.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1704
+    },
+    {
+      "label": "transportation.md",
+      "query": "cycle for short trips",
+      "hashed": [
+        "transportation.md",
+        "transportation.md",
+        "electricity_energy.md"
+      ],
+      "lexical": [
+        "transportation.md",
+        "transportation.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1503
+    },
+    {
+      "label": "transportation.md",
+      "query": "battery electric vehicles",
+      "hashed": [
+        "cooking_lpg.md",
+        "transportation.md",
+        "diet_food.md"
+      ],
+      "lexical": [
+        "transportation.md",
+        "cooking_lpg.md",
+        "transportation.md"
+      ],
+      "contextChars": 1199
+    },
+    {
+      "label": "transportation.md",
+      "query": "replace domestic flights with rail",
+      "hashed": [
+        "transportation.md",
+        "diet_food.md",
+        "cooking_lpg.md"
+      ],
+      "lexical": [
+        "transportation.md",
+        "cooking_lpg.md",
+        "electricity_energy.md"
+      ],
+      "contextChars": 1127
+    },
+    {
+      "label": "transportation.md",
+      "query": "short haul aviation emissions",
+      "hashed": [
+        "transportation.md",
+        "cooking_lpg.md",
+        "electricity_energy.md"
+      ],
+      "lexical": [
+        "transportation.md",
+        "transportation.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1084
+    },
+    {
+      "label": "transportation.md",
+      "query": "gasoline diesel motor vehicles",
+      "hashed": [
+        "transportation.md",
+        "transportation.md",
+        "transportation.md"
+      ],
+      "lexical": [
+        "transportation.md",
+        "transportation.md",
+        "transportation.md"
+      ],
+      "contextChars": 1274
+    },
+    {
+      "label": "transportation.md",
+      "query": "highway speeding economy",
+      "hashed": [
+        "transportation.md",
+        "diet_food.md",
+        "electricity_energy.md"
+      ],
+      "lexical": [
+        "transportation.md",
+        "cooking_lpg.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1756
+    },
+    {
+      "label": "transportation.md",
+      "query": "walking instead of driving",
+      "hashed": [
+        "transportation.md",
+        "transportation.md",
+        "electricity_energy.md"
+      ],
+      "lexical": [
+        "electricity_energy.md",
+        "cooking_lpg.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1537
+    },
+    {
+      "label": "diet_food.md",
+      "query": "plant based meals",
+      "hashed": [
+        "transportation.md",
+        "transportation.md",
+        "diet_food.md"
+      ],
+      "lexical": [
+        "diet_food.md",
+        "diet_food.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1326
+    },
+    {
+      "label": "diet_food.md",
+      "query": "vegan diet carbon footprint",
+      "hashed": [
+        "diet_food.md",
+        "diet_food.md",
+        "transportation.md"
+      ],
+      "lexical": [
+        "diet_food.md",
+        "diet_food.md",
+        "electricity_energy.md"
+      ],
+      "contextChars": 1408
+    },
+    {
+      "label": "diet_food.md",
+      "query": "beef and lamb methane",
+      "hashed": [
+        "diet_food.md",
+        "electricity_energy.md",
+        "cooking_lpg.md"
+      ],
+      "lexical": [
+        "diet_food.md",
+        "diet_food.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1628
+    },
+    {
+      "label": "diet_food.md",
+      "query": "eat less meat",
+      "hashed": [
+        "diet_food.md",
+        "diet_food.md",
+        "cooking_lpg.md"
+      ],
+      "lexical": [
+        "diet_food.md",
+        "diet_food.md",
+        "electricity_energy.md"
+      ],
+      "contextChars": 1326
+    },
+    {
+      "label": "diet_food.md",
+      "query": "compost household scraps",
+      "hashed": [
+        "cooking_lpg.md",
+        "diet_food.md",
+        "electricity_energy.md"
+      ],
+      "lexical": [
+        "diet_food.md",
+        "cooking_lpg.md",
+        "electricity_energy.md"
+      ],
+      "contextChars": 1287
+    },
+    {
+      "label": "diet_food.md",
+      "query": "reduce food waste",
+      "hashed": [
+        "diet_food.md",
+        "cooking_lpg.md",
+        "cooking_lpg.md"
+      ],
+      "lexical": [
+        "diet_food.md",
+        "cooking_lpg.md",
+        "diet_food.md"
+      ],
+      "contextChars": 1434
+    },
+    {
+      "label": "diet_food.md",
+      "query": "seasonal local produce",
+      "hashed": [
+        "diet_food.md",
+        "transportation.md",
+        "diet_food.md"
+      ],
+      "lexical": [
+        "diet_food.md",
+        "cooking_lpg.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1575
+    },
+    {
+      "label": "diet_food.md",
+      "query": "food miles refrigeration",
+      "hashed": [
+        "diet_food.md",
+        "cooking_lpg.md",
+        "transportation.md"
+      ],
+      "lexical": [
+        "diet_food.md",
+        "cooking_lpg.md",
+        "diet_food.md"
+      ],
+      "contextChars": 1650
+    },
+    {
+      "label": "diet_food.md",
+      "query": "vegetarian diet emissions",
+      "hashed": [
+        "diet_food.md",
+        "diet_food.md",
+        "diet_food.md"
+      ],
+      "lexical": [
+        "diet_food.md",
+        "cooking_lpg.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1350
+    },
+    {
+      "label": "diet_food.md",
+      "query": "landfill methane",
+      "hashed": [
+        "transportation.md",
+        "diet_food.md",
+        "transportation.md"
+      ],
+      "lexical": [
+        "diet_food.md",
+        "diet_food.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1500
+    },
+    {
+      "label": "diet_food.md",
+      "query": "meatless days",
+      "hashed": [
+        "diet_food.md",
+        "cooking_lpg.md",
+        "electricity_energy.md"
+      ],
+      "lexical": [
+        "diet_food.md",
+        "cooking_lpg.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1628
+    },
+    {
+      "label": "diet_food.md",
+      "query": "livestock feed and land use",
+      "hashed": [
+        "diet_food.md",
+        "transportation.md",
+        "cooking_lpg.md"
+      ],
+      "lexical": [
+        "diet_food.md",
+        "diet_food.md",
+        "cooking_lpg.md"
+      ],
+      "contextChars": 1551
+    }
+  ],
+  "fallback": [
+    {
+      "profile": [
+        50,
+        30,
+        10,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        50,
+        30,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        10,
+        50,
+        30
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        30,
+        10,
+        10,
+        50
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        50,
+        10,
+        30,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        50,
+        10,
+        30
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        30,
+        10,
+        50,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        30,
+        10,
+        50
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        50,
+        10,
+        10,
+        30
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        30,
+        50,
+        10,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        30,
+        50,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        10,
+        30,
+        50
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        50,
+        30,
+        10,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        50,
+        30,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        10,
+        50,
+        30
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        30,
+        10,
+        10,
+        50
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        50,
+        10,
+        30,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        50,
+        10,
+        30
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        30,
+        10,
+        50,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        30,
+        10,
+        50
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        50,
+        10,
+        10,
+        30
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        30,
+        50,
+        10,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        30,
+        50,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        10,
+        30,
+        50
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        50,
+        30,
+        10,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        50,
+        30,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        10,
+        50,
+        30
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        30,
+        10,
+        10,
+        50
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        50,
+        10,
+        30,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        50,
+        10,
+        30
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        30,
+        10,
+        50,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        30,
+        10,
+        50
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        50,
+        10,
+        10,
+        30
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        30,
+        50,
+        10,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        30,
+        50,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        10,
+        30,
+        50
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        50,
+        30,
+        10,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        50,
+        30,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        10,
+        50,
+        30
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        30,
+        10,
+        10,
+        50
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        50,
+        10,
+        30,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        50,
+        10,
+        30
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        30,
+        10,
+        50,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        30,
+        10,
+        50
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        50,
+        10,
+        10,
+        30
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        30,
+        50,
+        10,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        30,
+        50,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        10,
+        30,
+        50
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        50,
+        30,
+        10,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    },
+    {
+      "profile": [
+        10,
+        50,
+        30,
+        10
+      ],
+      "passed": true,
+      "failedCalls": 5
+    }
+  ]
+}
